@@ -13,8 +13,8 @@ systemctl --user enable --now mixer-daemon.socket
 ```
 
 The package does not enable anything by itself. It replaces `gpd-pocket-mixer`,
-which owned the same files, and builds with a static copy of
-[ctui](https://github.com/goabonga/ctui), downloaded at build time.
+which owned the same files, and depends on the
+[ctui](https://github.com/goabonga/ctui) package, which must be installed to build it.
 
 ## What it installs
 
