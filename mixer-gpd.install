@@ -11,8 +11,8 @@ post_install() {
     plays: no other program may hold it. An existing ALSA override can change default.
 ==> To keep the mixer settings across boots without alsactl (as root):
       systemctl mask alsa-restore.service
+      systemctl enable --now mixer-state.service
       mixer --store /var/lib/mixer/chtrt5645.state
-      systemctl enable mixer-state.service
 MSG
 }
 
