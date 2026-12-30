@@ -22,7 +22,7 @@ backup=('etc/alsa/conf.d/99-mixer.conf')
 install=mixer-gpd.install
 source=("$pkgname-$pkgver.tar.gz::$url/archive/refs/tags/v$pkgver.tar.gz")
 # Provisional: set the checksum of mixer-gpd once the tag v$pkgver exists.
-sha256sums=('SKIP')
+sha256sums=('a89a427d8e8f2c3581c501bda3cb9bebdaeffa420d6a4bc706c1259bf58d671c')
 
 build() {
   cd "$pkgname-$pkgver"

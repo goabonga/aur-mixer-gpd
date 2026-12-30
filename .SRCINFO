@@ -19,6 +19,6 @@ pkgbase = mixer-gpd
 	options = !debug
 	backup = etc/alsa/conf.d/99-mixer.conf
 	source = mixer-gpd-0.1.0.tar.gz::https://github.com/goabonga/mixer-gpd/archive/refs/tags/v0.1.0.tar.gz
-	sha256sums = SKIP
+	sha256sums = a89a427d8e8f2c3581c501bda3cb9bebdaeffa420d6a4bc706c1259bf58d671c
 
 pkgname = mixer-gpd
