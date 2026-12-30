@@ -3,3 +3,4 @@
 *.pkg.tar.*
 *.log
 __pycache__/
+*.tar.gz
