@@ -31,6 +31,11 @@ jobs:
         run: |
           useradd -m builder
           chown -R builder .
+      - name: Install the ctui package from the AUR
+        run: |
+          su builder -c 'git clone https://aur.archlinux.org/ctui.git /tmp/ctui'
+          su builder -c 'cd /tmp/ctui && makepkg --force --nodeps'
+          pacman -U --noconfirm /tmp/ctui/*.pkg.tar.zst
       - name: Local source checksums
         run: su builder -c scripts/check-sums.sh
       - name: .SRCINFO matches the PKGBUILD
